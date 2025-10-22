@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>FullScreen</key>
+			<true/>
+			<key>IgnoreManifestScope</key>
+			<true/>
+			<key>IsRemovable</key>
+			<true/>
+			<key>Label</key>
+			<string>YouCine</string>
+			<key>PayloadDescription</key>
+			<string>Adds a Web Clip.</string>
+			<key>PayloadDisplayName</key>
+			<string>Web Clip (YouCine)</string>
+			<key>PayloadIdentifier</key>
+			<string>f5e4a576</string>
+			<key>PayloadOrganization</key>
+			<string>YouCine</string>
+			<key>PayloadType</key>
+			<string>com.apple.webClip.managed</string>
+			<key>PayloadUUID</key>
+			<string>bb4cfd5e-33c1-4040-a48e-c9d8a9b93ae3</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>SavedIdentifier</key>
+			<string>528429D4970B44CD8FBCF3C1D7CB575D</string>
+			<key>URL</key>
+			<string>https://www.youcineweb.com</string>
+		</dict>
+	</array>
+	<key>PayloadDescription</key>
+	<string>Acesse o YouCine diretamente da sua tela inicial</string>
+	<key>PayloadDisplayName</key>
+	<string>YouCine</string>
+	<key>PayloadIdentifier</key>
+	<string>f5e4a576</string>
+	<key>PayloadOrganization</key>
+	<string>YouCine</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>f5e4a576-2c16-42ad-afe4-7e16d704c046</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>ProfileWasEncrypted</key>
+	<false/>
+	<key>TargetDeviceType</key>
+	<integer>0</integer>
+</dict>
+</plist>
